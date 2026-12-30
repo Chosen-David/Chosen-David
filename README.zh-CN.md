@@ -12,7 +12,7 @@
 
 专注于 **大模型训练、大模型推理、GPU 算子开发与 Agent 系统**，涵盖分布式训练（FSDP / MoE / EP）、推理服务与低精度压缩、CUDA / CuTe / Triton 高性能算子以及工程化 Agent 运行时。
 
-[Email](mailto:yuanshuowang37@gmail.com) · [64-GPU 分布式训练交互图谱](https://chosen-david.github.io/LLM_train_notes/interactive/torchtitan-64gpu.html) · [技术博客（CSDN）](https://blog.csdn.net/qq_71640350)<!-- · [Google Scholar](https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID) -->
+[Email](mailto:yuanshuowang37@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=v93AC3wAAAAJ) · [64-GPU 分布式训练交互图谱](https://chosen-david.github.io/LLM_train_notes/interactive/torchtitan-64gpu.html) · [技术博客（CSDN）](https://blog.csdn.net/qq_71640350)
 
 ---
 

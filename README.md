@@ -12,7 +12,7 @@
 
 I work on **LLM training & inference systems**, **GPU kernel development** (CUDA / CuTe / Triton), and **agentic systems**—spanning distributed parallelism (FSDP / MoE), low-precision serving, custom kernels, and production agent runtimes.
 
-[Email](mailto:yuanshuowang37@gmail.com) · [Interactive 64-GPU Training Atlas](https://chosen-david.github.io/LLM_train_notes/interactive/torchtitan-64gpu.html) · [Technical Blog (CSDN)](https://blog.csdn.net/qq_71640350)<!-- · [Google Scholar](https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID) -->
+[Email](mailto:yuanshuowang37@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=v93AC3wAAAAJ) · [Interactive 64-GPU Training Atlas](https://chosen-david.github.io/LLM_train_notes/interactive/torchtitan-64gpu.html) · [Technical Blog (CSDN)](https://blog.csdn.net/qq_71640350)
 
 ---
 
